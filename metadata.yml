@@ -23,7 +23,7 @@ Output:
 Output Dimension: 6
 Output Consistency: Fixed
 Interpretation: Probability of antimicrobial activity against Enterobacter spp. 
-  from 5 ChEMBL-trained sub-models, plus a quality-weighted consensus score.
+  from 5 ChEMBL-trained sub-models, plus a consensus score weighted by sub-model performance and training-set size.
 Tag:
   - Gram-negative bacteria
   - Antimicrobial activity
